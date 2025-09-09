@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <link rel="stylesheet" href="adminstyle.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/bootstrap-grid.css">
+</head>
+
+<body>
+
+    <header id="menu">
+       <div class="navbar bg-body-tertiary">
+            <div class="container-fluid">
+                <form class="d-flex" role="search">
+                    <input id="searchInput" class="form-control me-2" type="search" placeholder="Search"
+                        aria-label="Search" />
+                    <button id="searchButton" class="btn btn-outline-success" type="button" onclick="showSearch()">
+                        Search
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <nav id="opciones">
+            <a class="linksm" href="noticias.html">Noticias</a>
+            <a class="linksm" href="admin.html">Admin</a>
+            <a class="linksm" href="signup.html">Sign up</a>
+            <a class="linksm" href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+
+
+        <section id="formulariocaja">
+            <h2 id="part1caja">Ingrese sus datos</h2>
+
+            <div id="part2caja">
+                <div class="columnascaja">
+                    <div class="filascaja">
+                        <label for="usuario">Usuario</label>
+                        <input type="text" name="usuario" class="texto" placeholder="completar" required>
+                    </div>
+
+                </div>
+
+
+                <div class="columnascaja">
+                    <div class="filascaja">
+                        <label for="contraseña">Contraseña</label>
+                        <input type="contraseña" name="contraseña" class="texto" placeholder="completar" required>
+                    </div>
+                </div>
+
+                <div class="columnascaja">
+                    <div class="filascaja-botones">
+
+
+                        <button type="button" class="btn btn-primary" id="loginn">Log in</button>
+
+                        <a href="signup.html">
+                            <button type="button" class="btn btn-primary">Sign up</button>
+                        </a>
+
+                        <a href="noticias.html">
+                            <button type="button" class="btn btn-primary">Cancelar</button>
+                        </a>
+                    </div>
+                </div>
+
+
+
+            </div>
+        </section>
+
+
+
+
+
+
+
+    </main>
+
+
+
+
+    <footer>
+
+    </footer>
+    <script src="search.js"></script>
+    <script src="log-in.js"></script>
+    <script src="js/bootstrap.js"></script>
+    <script src="js/bootstrap.bundle.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos</title>
+    <link rel="stylesheet" href="aboutstyle.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/bootstrap-grid.css">
+</head>
+
+<body>
+
+    <header id="menu">
+        <div class="navbar bg-body-tertiary">
+            <div class="container-fluid">
+                <form class="d-flex" role="search">
+                    <input id="searchInput" class="form-control me-2" type="search" placeholder="Search"
+                        aria-label="Search" />
+                    <button id="searchButton" class="btn btn-outline-success" type="button" onclick="showSearch()">
+                        Search
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <nav id="opciones">
+            <a class="linksm" href="noticias.html">Noticias</a>
+            <a class="linksm" href="admin.html">Admin</a>
+            <a class="linksm" href="signup.html">Sign up</a>
+            <a class="linksm" href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main>
+
+
+        <section id="myv">
+            <div class="card mb-3" style="max-width: 540px;">
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <img src="imageness/mision.webp" class="img-fluid rounded-start" alt="...">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h5 class="card-title">Mision</h5>
+                            <p class="card-text">Nuestra misión es transformar lo cotidiano en experiencias inesperadas
+                                y significativas, fusionando lo simple con lo extraordinario. Creemos que cada
+                                interacción, por más pequeña que parezca, tiene el poder de generar un impacto positivo
+                                y duradero en las personas y en el entorno que habitan. Por eso trabajamos en diseñar
+                                propuestas que no solo resuelvan necesidades inmediatas, sino que también despierten
+                                curiosidad, motiven la reflexión y conecten emocionalmente con quienes las viven.
+                                Buscamos inspirar a otros a mirar lo común desde una perspectiva distinta, demostrando
+                                que incluso lo más trivial puede convertirse en una oportunidad para innovar, aprender y
+                                crecer colectivamente.</p>
+                            <button type="button" class="btn btn-outline-primary">Cambiar tamaño de letra</button>
+                            <button type="button" class="btn btn-outline-primary">Cambiar color de letra</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-3" style="max-width: 540px;">
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <img src="imageness/viison.jpeg" class="img-fluid rounded-start" alt="...">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h5 class="card-title">Vision</h5>
+                            <p class="card-text">Nuestra visión es consolidarnos como un referente improbable pero
+                                inolvidable, un espacio en el que la creatividad, la planificación y lo inesperado
+                                conviven en perfecta sintonía. No aspiramos a seguir los moldes establecidos ni a
+                                replicar caminos ya recorridos, sino a abrir nuevas rutas que se sientan auténticas,
+                                arriesgadas y, al mismo tiempo, profundamente humanas. Imaginamos un futuro donde las
+                                ideas más aleatorias puedan convivir con los proyectos más estructurados, generando un
+                                equilibrio que invite a cuestionar lo habitual y a replantear la forma en que concebimos
+                                el presente. Queremos ser reconocidos como una organización que no teme al cambio, que
+                                abraza lo diferente y que convierte lo impredecible en su mayor fortaleza.</p>
+                            <button type="button" class="btn btn-outline-primary">Cambiar tamaño de letra</button>
+                            <button type="button" class="btn btn-outline-primary">Cambiar color de letra</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+
+
+
+        <section id="carrusel">
+            <div id="carouselExampleCaptions" class="carousel slide">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="imageness/per1.jpg" class="d-block w-100" alt="...">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Humberto Leandro</h5>
+                            <p>Un buen amigo y gran profesional</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imageness/per2.webp" class="d-block w-100" alt="...">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Kim Jong-un</h5>
+                            <p>Nombre bastante cuestionable</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imageness/per3.jpg" class="d-block w-100" alt="...">
+                        <div class="carousel-caption d-none d-md-block">
+                            <h5>Jorge Ingnacio</h5>
+                            <p>El jefe</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </main>
+
+
+
+
+    <footer>
+
+    </footer>
+    <script src="search.js"></script>
+    <script src="js/bootstrap.js"></script>
+    <script src="js/bootstrap.bundle.js"></script>
+</body>
+
+</html>
